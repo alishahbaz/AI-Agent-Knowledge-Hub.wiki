@@ -1,7 +1,7 @@
 # Wiki Navigation
 
 **Start Here**
-- [Home](https://github.com/alishahbaz/AI-Agent-Knowledge-Hub/wiki/Home.md)
+- [Home](https://github.com/alishahbaz/AI-Agent-Knowledge-Hub)
 
 **Core Concepts**
 - [Modern AI Basics](Modern-AI-Basics.md)
